@@ -61,3 +61,6 @@ python main.py
 ## Author
 
 Your Name
+## Project Screenshot
+
+![Sign Language Recognition](project-screenshot.png)
